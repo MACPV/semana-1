@@ -1,0 +1,279 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  background-color: #0d1117;
+  color: white;
+  min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #161b22;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 3rem;
+  border-bottom: 1px solid #30363d;
+}
+
+.navbar > div:first-child {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.navbar > div:last-child {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo {
+  height: 2rem;
+}
+
+.navbar a {
+  color: #c9d1d9;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.2s;
+}
+
+.navbar a:hover {
+  color: white;
+}
+
+.navbar button {
+  background-color: transparent;
+  color: #58a6ff;
+  border: 1px solid #30363d;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.navbar button:hover {
+  background-color: #1f2937;
+  border-color: #58a6ff;
+}
+
+.navbar .avatar {
+  height: 2rem;
+  width: 2rem;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 4rem 1rem 3rem;
+  background-color: #0d1117;
+}
+
+header h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+header p {
+  font-size: 1.2rem;
+  color: #8b949e;
+}
+
+/* Búsqueda y filtros */
+.busqueda {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 3rem;
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 3rem;
+  flex-wrap: wrap;
+}
+
+.busqueda input[type="text"] {
+  flex: 1;
+  min-width: 300px;
+  padding: 0.75rem 1rem;
+  padding-left: 2.5rem;
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  color: white;
+  font-size: 1rem;
+  position: relative;
+}
+
+.busqueda input[type="text"]::placeholder {
+  color: #6e7681;
+}
+
+.busqueda input[type="text"]:focus {
+  outline: none;
+  border-color: #58a6ff;
+  background-color: #0d1117;
+}
+
+.busqueda select {
+  padding: 0.75rem 2rem 0.75rem 1rem;
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  color: #c9d1d9;
+  font-size: 1rem;
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%238b949e' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+  min-width: 150px;
+}
+
+.busqueda select:hover {
+  background-color: #1c2128;
+  border-color: #8b949e;
+}
+
+.busqueda select:focus {
+  outline: none;
+  border-color: #58a6ff;
+}
+
+/* Resultados de búsqueda */
+.resultados {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 3rem;
+}
+
+.resultados h2 {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+  font-weight: 500;
+}
+
+/* Cards de empleo */
+.card-empleo {
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  transition: all 0.2s;
+}
+
+.card-empleo:hover {
+  background-color: #1c2128;
+  border-color: #58a6ff;
+}
+
+.propuesta {
+  flex: 1;
+}
+
+.titulo h3 {
+  font-size: 1.25rem;
+  color: white;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.empresa-ubicacion {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #8b949e;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.empresa-ubicacion p {
+  color: #30363d;
+}
+
+.descripcion {
+  color: #c9d1d9;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+.boton-card {
+  background-color: #238636;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.5rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  align-self: center;
+  margin-left: 2rem;
+}
+
+.boton-card:hover {
+  background-color: #2ea043;
+}
+
+/* Paginación */
+.boton-paginas {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin: 3rem 0;
+  padding-bottom: 3rem;
+}
+
+.boton-paginas button {
+  background-color: #161b22;
+  color: #c9d1d9;
+  border: 1px solid #30363d;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  min-width: 2.5rem;
+  transition: all 0.2s;
+}
+
+.boton-paginas button:hover {
+  background-color: #1c2128;
+  border-color: #58a6ff;
+}
+
+.boton-paginas button:nth-child(2) {
+  background-color: #58a6ff;
+  color: white;
+  border-color: #58a6ff;
+}
+
+/* Utilidades adicionales */
+search {
+  flex: 1;
+  min-width: 300px;
+  position: relative;
+}
+
+search::before {
+  content: "🔍";
+  position: absolute;
+  left: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1rem;
+  color: #6e7681;
+  z-index: 1;
+}
